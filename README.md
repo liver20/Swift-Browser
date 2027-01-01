@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="swiftbrowser-icon.png" alt="Swift Browser Logo" width="128" height="128" />
+  <img src="1798737150035.png" alt="Swift Browser Logo" width="128" height="128" />
 </p>
 
 <h1 align="center">Swift Browser</h1>
